@@ -1,0 +1,1 @@
+Extract the entire ZIP using Extract All before opening index.html. Keep assets next to index.html. Do not open index.html directly from the ZIP preview. For a single-file version, use the separately supplied Standalone HTML; its downloads and images are embedded.
